@@ -6,6 +6,7 @@ jobs:
   job1:
     name: First Job
     runs-on: ubuntu-latest
+    steps:
       - name: Step one
         uses: actions/checkout@v4
       - name: Step Two
@@ -14,6 +15,7 @@ jobs:
   job2:
     name: Second Job
     runs-on: windows-latest
+    steps:
       - name: Step one
         uses: actions/checkout@v4
       - name: Step Two
